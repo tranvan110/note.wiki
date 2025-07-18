@@ -1,4 +1,4 @@
-* [nRF52840](file:///C:/Users/nq814f/Downloads/nRF52840_PS_v1.11.pdf)
+* [nRF52840](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiNguyiyMeOAxV_GDQIHUkAN3UQFnoECAoQAQ&url=https%3A%2F%2Ffiles.seeedstudio.com%2Fwiki%2FXIAO-BLE%2FNano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * [flashing-and-debugging-nrf5152-with-a-cheap-blackm](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm)
 * [AQY214S](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
 * [ad9283](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9283.pdf)
