@@ -8,3 +8,4 @@
 * [esp-idf](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/tools/idf-tools.html)
 * [ESP32 bootloader](https://github.com/espressif/esp-idf/tree/master/components/bootloader/subproject/main)
 * [ESP32/ESP32C3 MDK](https://github.com/cpq/mdk)
+* [ESP32 header](https://github.com/espressif/esp-idf/tree/release/v5.3/components/soc/esp32/include/soc)
