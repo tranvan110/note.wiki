@@ -1,4 +1,5 @@
 * [esp32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf)
+* [STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 * [nRF52840](https://files.seeedstudio.com/wiki/XIAO-BLE/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * [ad9283](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9283.pdf)
 * [AQY214S](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
