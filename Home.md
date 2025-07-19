@@ -11,3 +11,4 @@
 * [ESP32/ESP32C3 MDK](https://github.com/cpq/mdk)
 * [ESP32 header](https://github.com/espressif/esp-idf/tree/release/v5.3/components/soc/esp32/include/soc)
 * [bare-metal-esp32](https://vivonomicon.com/2019/03/30/getting-started-with-bare-metal-esp32-programming/)
+* [ESP32 Downloading_guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/Downloading_guide.html)
