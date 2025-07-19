@@ -6,3 +6,5 @@
 * [NordicSnippets](https://github.com/andenore/NordicSnippets)
 * [flashing-and-debugging-nrf5152-with-a-cheap-blackm](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm)
 * [esp-idf](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/tools/idf-tools.html)
+* [ESP32 bootloader](https://github.com/espressif/esp-idf/tree/master/components/bootloader/subproject/main)
+* [ESP32/ESP32C3 MDK](https://github.com/cpq/mdk)
