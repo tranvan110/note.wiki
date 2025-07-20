@@ -5,6 +5,7 @@
 ## STM32
 * [Reference | STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 * [Datasheet | STM32F103](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
+* [Doc | Making my own Programmer/Debugger using ARM SWD](https://qcentlabs.com/posts/swd_banger/)
 
 ## ESP32
 * [Reference | ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf)
@@ -23,3 +24,6 @@
 * [Reference | nRF52840](https://files.seeedstudio.com/wiki/XIAO-BLE/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * [Doc | flashing-and-debugging-nrf5152-with-a-cheap-blackm](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm)
 * [Github | NordicSnippets](https://github.com/andenore/NordicSnippets)
+
+## PIC
+* [Doc | In-Circuit Serial Programming](https://ww1.microchip.com/downloads/en/devicedoc/30277d.pdf)
