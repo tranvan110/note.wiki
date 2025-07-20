@@ -10,6 +10,7 @@
 * [Reference | ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf)
 * [Datasheet | ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
 * [Datasheet | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf)
+* [Datasheet | ESP32-C3 module](https://dl.artronshop.co.th/ESP32-C3%20SuperMini%20datasheet.pdf)
 * [Doc | Downloadable IDF Tools](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/tools/idf-tools.html)
 * [Doc | bare-metal-esp32](https://vivonomicon.com/2019/03/30/getting-started-with-bare-metal-esp32-programming/)
 * [Doc | ESP32 Downloading_guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/Downloading_guide.html)
