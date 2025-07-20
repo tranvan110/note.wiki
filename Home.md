@@ -16,7 +16,7 @@
 * [Doc | ESP32 Downloading_guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/Downloading_guide.html)
 * [Github | Crosstool-NG ESP32 Toolchain](https://github.com/espressif/crosstool-NG)
 * [Github | A baremetal, single header ESP32/ESP32C3 SDK](https://github.com/cpq/mdk)
-* [Github | ESP32 header](https://github.com/espressif/esp-idf/tree/release/v5.3/components/soc/esp32/include/soc)
+* [Github | ESP32 header](https://github.com/espressif/esp-idf/tree/release/v5.3/components/soc)
 * [Github | ESP32 bootloader and linking file](https://github.com/espressif/esp-idf/tree/release/v5.3/components/bootloader/subproject/main)
 
 ## NRF52
