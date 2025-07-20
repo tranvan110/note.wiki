@@ -15,15 +15,16 @@
 * [Doc | Downloadable IDF Tools](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/tools/idf-tools.html)
 * [Doc | bare-metal-esp32](https://vivonomicon.com/2019/03/30/getting-started-with-bare-metal-esp32-programming/)
 * [Doc | ESP32 Downloading_guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/Downloading_guide.html)
-* [Github | ESP32 Toolchain](https://github.com/espressif/crosstool-NG)
-* [Github | ESP32/ESP32C3 MDK](https://github.com/cpq/mdk)
+* [Github | Crosstool-NG ESP32 Toolchain](https://github.com/espressif/crosstool-NG)
+* [Github | A baremetal, single header ESP32/ESP32C3 SDK](https://github.com/cpq/mdk)
 * [Github | ESP32 header](https://github.com/espressif/esp-idf/tree/release/v5.3/components/soc/esp32/include/soc)
-* [Github | ESP32 bootloader](https://github.com/espressif/esp-idf/tree/master/components/bootloader/subproject/main)
+* [Github | ESP32 bootloader and linking file](https://github.com/espressif/esp-idf/tree/release/v5.3/components/bootloader/subproject/main)
 
 ## NRF52
 * [Reference | nRF52840](https://files.seeedstudio.com/wiki/XIAO-BLE/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * [Doc | flashing-and-debugging-nrf5152-with-a-cheap-blackm](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/flashing-and-debugging-nrf5152-with-a-cheap-blackm)
-* [Github | NordicSnippets](https://github.com/andenore/NordicSnippets)
+* [Github | NordicSnippets bare-metal example code](https://github.com/andenore/NordicSnippets)
+* [Github | ESP32 SWD Flasher for nRF52](https://github.com/atc1441/ESP32_nRF52_SWD)
 
 ## PIC
 * [Doc | In-Circuit Serial Programming](https://ww1.microchip.com/downloads/en/devicedoc/30277d.pdf)
