@@ -6,7 +6,7 @@
 * [Reference | STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 * [Datasheet | STM32F103](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
 * [Doc | Making my own Programmer/Debugger using ARM SWD](https://qcentlabs.com/posts/swd_banger/)
-* [Github | stm32-startup-cpp](https://github.com/csrohit/stm32-startup-cpp/tree/main)
+* [Github | Writing Startup script for Cortex M controllers in C++](https://github.com/csrohit/stm32-startup-cpp/tree/main)
 
 ## ESP32
 * [Reference | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf)
