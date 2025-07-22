@@ -15,7 +15,7 @@
 * [Datasheet | ESP32-C3 module](https://dl.artronshop.co.th/ESP32-C3%20SuperMini%20datasheet.pdf)
 * [Doc | Build System](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/build-system.html)
 * [Doc | Linker Script Generation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/linker-script-generation.html)
-* [Doc | Downloading Guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/Downloading_guide.html)
+* [Doc | Downloading Guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32c3/Get_Started/Downloading_guide.html)
 * [Doc | Downloadable IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/tools/idf-tools.html)
 * [Doc | Getting Started with Bare Metal ESP32 Programming](https://vivonomicon.com/2019/03/30/getting-started-with-bare-metal-esp32-programming/)
 * [Github | ESP32 header](https://github.com/espressif/esp-idf/tree/master/components/soc)
