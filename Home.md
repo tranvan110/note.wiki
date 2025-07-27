@@ -16,6 +16,7 @@
 * [Doc | ESP32C3 Build System](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/build-system.html)
 * [Doc | ESP32C3 Linker Script Generation](https://docs.esressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/linker-script-generation.html)
 * [Doc | ESP32C3 Firmware Image Format](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/firmware-image-format.html)
+* [Doc | ESP32C3 Flasher Stub](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/esptool/flasher-stub.html)
 * [Doc | ESP32C3 Downloading Guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32c3/Get_Started/Downloading_guide.html)
 * [Doc | ESP32C3 Downloadable IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/tools/idf-tools.html)
 * [Doc | RISC-V Instruction Set Specification](https://msyksphinz-self.github.io/riscv-isadoc/#_rv32i_rv64i_instructions)
