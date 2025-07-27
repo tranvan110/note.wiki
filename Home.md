@@ -18,6 +18,7 @@
 * [Doc | ESP32C3 Firmware Image Format](https://docs.espressif.com/projects/esptool/en/latest/esp32c3/advanced-topics/firmware-image-format.html)
 * [Doc | ESP32C3 Downloading Guide](https://docs.espressif.com/projects/esp-at/en/latest/esp32c3/Get_Started/Downloading_guide.html)
 * [Doc | ESP32C3 Downloadable IDF Tools](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-guides/tools/idf-tools.html)
+* [Doc | RISC-V Instruction Set Specification](https://msyksphinz-self.github.io/riscv-isadoc/#_rv32i_rv64i_instructions)
 * [Doc | Getting Started with Bare Metal ESP32 Programming](https://vivonomicon.com/2019/03/30/getting-started-with-bare-metal-esp32-programming/)
 * [Github | ESP32 header](https://github.com/espressif/esp-idf/tree/master/components/soc)
 * [Github | ESP32 bootloader and linking file](https://github.com/espressif/esp-idf/tree/master/components/bootloader/subproject/main)
