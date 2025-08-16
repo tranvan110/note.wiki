@@ -9,6 +9,14 @@
 * [Doc | Writing Linker Script for STM32](https://medium.com/@csrohit/writing-linker-script-for-stm32-arm-cortex-m3-%EF%B8%8F-fdc2acaaddcc)
 * [Github | Writing Startup script for Cortex M controllers in C++](https://github.com/csrohit/stm32-startup-cpp/tree/main)
 
+## CV1800B (Milkv-duo)
+* [Doc | Cvitek Reference Documentation](https://milkv.io/docs/duo/resources/mmf)
+* [Doc | CV181x/CV180x BSP + MPI SDK 开发文档汇总 (BSP + MPI Software Development Document)](https://developer.sophgo.com/thread/471.html)
+* [Doc | ISC-V Milk-V Duo User Guide](https://spotpear.com/index/study/detail/id/1038.html)
+* [Doc | Use Opensbi to boot your own operating system](https://community.milkv.io/t/opensbi/681)
+* [Doc | Milk-v Duo Compilation Process Part II- Compiling Small Core FreeRTOS](https://forum.sophgo.com/t/milk-v-duo-compilation-process-part-ii-compiling-small-core-freertos/393)
+* [Doc | 8051 Core](https://milkv.io/docs/duo/getting-started/8051core)
+
 ## ESP32
 * [Reference | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf)
 * [Datasheet | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf)
