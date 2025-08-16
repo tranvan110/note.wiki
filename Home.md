@@ -17,6 +17,7 @@
 * [Doc | Milk-v Duo Compilation Process Part II- Compiling Small Core FreeRTOS](https://forum.sophgo.com/t/milk-v-duo-compilation-process-part-ii-compiling-small-core-freertos/393)
 * [Doc | 8051 Core](https://milkv.io/docs/duo/getting-started/8051core)
 * [Github | Milk-V Duo](https://github.com/orgs/milkv-duo/repositories?type=all)
+* [Github | Sophgo Technologies](https://github.com/sophgo)
 
 ## ESP32
 * [Reference | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf)
