@@ -47,5 +47,6 @@
 * [Doc | In-Circuit Serial Programming](https://ww1.microchip.com/downloads/en/devicedoc/30277d.pdf)
 
 ## OpenGL
+* [Opengl getting started khronos](https://www.khronos.org/opengl/wiki/Getting_Started)
 * [Learn opengl](https://learnopengl.com/)
 * [The Book of Shaders](https://thebookofshaders.com/)
