@@ -48,5 +48,6 @@
 
 ## OpenGL
 * [Opengl getting started khronos](https://www.khronos.org/opengl/wiki/Getting_Started)
+* [Opengl book](https://openglbook.com/chapter-1-getting-started.html)
 * [Learn opengl](https://learnopengl.com/)
 * [The Book of Shaders](https://thebookofshaders.com/)
