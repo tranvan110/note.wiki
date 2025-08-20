@@ -47,4 +47,5 @@
 * [Doc | In-Circuit Serial Programming](https://ww1.microchip.com/downloads/en/devicedoc/30277d.pdf)
 
 ## OpenGL
+* [Learn opengl](https://learnopengl.com/)
 * [The Book of Shaders](https://thebookofshaders.com/)
