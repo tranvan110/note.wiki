@@ -1,6 +1,8 @@
 ## IC
 * [AQY214 | PhotoMOS relays](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
 * [AD9283 | 8-Bit, 50 MSPS/80 MSPS/100 MSPS 3V A/D Converter](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9283.pdf)
+* [RTL2832U | DVB-T COFDM Demodulator + USB 2.0](https://homepages.uni-regensburg.de/~erc24492/SDR/Data_rtl2832u.pdf)
+* [R820T | High Performance Low Power Advanced Digital TV Silicon Tuner](https://rtl-sdr.com/wp-content/uploads/2013/04/R820T_datasheet-Non_R-20111130_unlocked.pdf)
 
 ## STM32
 * [Reference | STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
@@ -45,6 +47,11 @@
 
 ## PIC
 * [Doc | In-Circuit Serial Programming](https://ww1.microchip.com/downloads/en/devicedoc/30277d.pdf)
+
+## RTL-SDR
+* [Reference | R820T2 Register Description](https://www.rtl-sdr.com/wp-content/uploads/2016/12/R820T2_Register_Description.pdf)
+* [Github | SDR++ rtl-sdr source](https://github.com/Sultan-papagani/sdrpp_rtlsdr_source)
+* [Github | Turns Realtek RTL2832 based DVB dongle into a SDR receiver](https://github.com/old-dab/rtlsdr/tree/master)
 
 ## OpenGL
 * [Opengl getting started khronos](https://www.khronos.org/opengl/wiki/Getting_Started)
