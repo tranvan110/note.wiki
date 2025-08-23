@@ -51,6 +51,9 @@
 ## RTL-SDR
 * [Reference | R820T2 Register Description](https://www.rtl-sdr.com/wp-content/uploads/2016/12/R820T2_Register_Description.pdf)
 * [Doc | RTL-SDR (RTL2832U) and software defined radio news and projects](https://www.rtl-sdr.com/)
+* [Doc | SDR++ USER GUIDE](https://www.sdrpp.org/manual.pdf)
+* [Doc | Control low and high cut of a filter](https://github.com/AlexandreRouma/SDRPlusPlus/issues/883)
+* [Github | SDRPlusPlus](https://github.com/AlexandreRouma/SDRPlusPlus/tree/master)
 * [Github | SDR++ rtl-sdr source](https://github.com/Sultan-papagani/sdrpp_rtlsdr_source)
 * [Github | Turns Realtek RTL2832 based DVB dongle into a SDR receiver](https://github.com/old-dab/rtlsdr/tree/master)
 * [Github | lib rtl-sdr](https://github.com/librtlsdr/librtlsdr/tree/master)
