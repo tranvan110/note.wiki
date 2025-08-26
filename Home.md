@@ -56,7 +56,7 @@
 * [Doc | Control low and high cut of a filter](https://github.com/AlexandreRouma/SDRPlusPlus/issues/883)
 * [Github | SDRPlusPlus](https://github.com/AlexandreRouma/SDRPlusPlus/tree/master)
 * [Github | SDR++ rtl-sdr source](https://github.com/Sultan-papagani/sdrpp_rtlsdr_source)
-* [Github | lib rtl-sdr](https://github.com/osmocom/rtl-sdr)
+* [Github | RTL-SDR lib](https://github.com/librtlsdr)
 
 ## OpenGL
 * [Opengl getting started khronos](https://www.khronos.org/opengl/wiki/Getting_Started)
