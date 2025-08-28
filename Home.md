@@ -5,7 +5,7 @@
 * [R820T | High Performance Low Power Advanced Digital TV Silicon Tuner](https://rtl-sdr.com/wp-content/uploads/2013/04/R820T_datasheet-Non_R-20111130_unlocked.pdf)
 
 ## Can bus
-* [Doc | CAN DBC File](https://www.csselectronics.com/pages/can-dbc-file-database-intro)
+* [Doc | CAN DBC File Explained](https://www.csselectronics.com/pages/can-dbc-file-database-intro)
 * [Doc | Awesome Tools, Hardware And Resources For CAN Bus](https://github.com/iDoka/awesome-canbus)
 
 ## STM32
