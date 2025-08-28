@@ -7,7 +7,8 @@
 ## Can bus
 * [Doc | CAN DBC File Explained](https://www.csselectronics.com/pages/can-dbc-file-database-intro)
 * [Doc | Awesome Tools, Hardware And Resources For CAN Bus](https://github.com/iDoka/awesome-canbus)
-* [Github | SavvyCAN-Qt based cross platform canbus tool](https://github.com/collin80/SavvyCAN)
+* [Github | SavvyCAN - Qt based cross platform canbus tool](https://github.com/collin80/SavvyCAN)
+* [Github | OpenDBC - Python API for your car](https://github.com/commaai/opendbc)
 
 ## STM32
 * [Reference | STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
