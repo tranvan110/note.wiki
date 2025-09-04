@@ -24,7 +24,7 @@
 * [Doc | Use Opensbi to boot your own operating system](https://community.milkv.io/t/opensbi/681)
 * [Doc | Milk-v Duo Compilation Process Part II- Compiling Small Core FreeRTOS](https://forum.sophgo.com/t/milk-v-duo-compilation-process-part-ii-compiling-small-core-freertos/393)
 * [Doc | 8051 Core](https://milkv.io/docs/duo/getting-started/8051core)
-* [Doc | XMODEM - a simple file transfer protocol](https://en.wikipedia.org/wiki/XMODEM)
+* [Doc | XMODEM-CRC - a simple file transfer protocol](https://en.wikipedia.org/wiki/XMODEM)
 * [Github | Milk-V Duo](https://github.com/orgs/milkv-duo/repositories?type=all)
 * [Github | Sophgo Technologies](https://github.com/sophgo)
 
