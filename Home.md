@@ -1,5 +1,6 @@
 ## IC
 * [AQY214 | PhotoMOS relays](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
+* [AL422B | 3Mbits FIFO Field Memory](https://images.100y.com.tw/pdf_file/33-Averlogic-AL422B.pdf)
 * [AD9283 | 8-Bit, 50 MSPS/80 MSPS/100 MSPS 3V A/D Converter](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9283.pdf)
 * [RTL2832U | DVB-T COFDM Demodulator + USB 2.0](https://homepages.uni-regensburg.de/~erc24492/SDR/Data_rtl2832u.pdf)
 * [R820T | High Performance Low Power Advanced Digital TV Silicon Tuner](https://rtl-sdr.com/wp-content/uploads/2013/04/R820T_datasheet-Non_R-20111130_unlocked.pdf)
