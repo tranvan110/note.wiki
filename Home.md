@@ -11,6 +11,9 @@
 * [Github | SavvyCAN - Qt based cross platform canbus tool](https://github.com/collin80/SavvyCAN)
 * [Github | OpenDBC - Python API for your car](https://github.com/commaai/opendbc)
 
+## Ingenic
+* [Doc | Reverse Engineering U-Boot for fun and profit](https://groundzeno.net/blog/reverse-engineering-uboot-for-fun-and-profit/)
+
 ## STM32
 * [Reference | STM32F1](https://www.st.com/resource/en/reference_manual/rm0008-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 * [Datasheet | STM32F103](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
