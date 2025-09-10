@@ -12,6 +12,7 @@
 * [Github | OpenDBC - Python API for your car](https://github.com/commaai/opendbc)
 
 ## Ingenic
+* [Reference | XBurst®1 CPU Core Programming Manual](https://matthiashauber.de/Hardware/TP-Link%20tapo%20C100/XBurst1%20CPU%20core%20-%20programming%20manual.pdf)
 * [Doc | Reverse Engineering U-Boot for fun and profit](https://groundzeno.net/blog/reverse-engineering-uboot-for-fun-and-profit/)
 
 ## STM32
