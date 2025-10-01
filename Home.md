@@ -23,6 +23,7 @@
 * [Github | Writing Startup script for Cortex M controllers in C++](https://github.com/csrohit/stm32-startup-cpp/tree/main)
 
 ## CV1800B (Milkv-duo)
+* [Reference | Openc906](https://cs107e.github.io/readings/XuanTie-OpenC906-UserManual.pdf)
 * [Doc | Cvitek Reference Documentation](https://milkv.io/docs/duo/resources/mmf)
 * [Doc | CV181x/CV180x BSP + MPI SDK 开发文档汇总 (BSP + MPI Software Development Document)](https://developer.sophgo.com/thread/471.html)
 * [Doc | ISC-V Milk-V Duo User Guide](https://spotpear.com/index/study/detail/id/1038.html)
