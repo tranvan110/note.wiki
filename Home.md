@@ -25,7 +25,7 @@
 ## CV1800B (Milkv-duo)
 * [Reference | Openc906](https://cs107e.github.io/readings/XuanTie-OpenC906-UserManual.pdf)
 * [Doc | Cvitek Reference Documentation](https://milkv.io/docs/duo/resources/mmf)
-* [Doc | CV181x/CV180x BSP + MPI SDK 开发文档汇总 (BSP + MPI Software Development Document)](https://developer.sophgo.com/thread/471.html)
+* [Doc | CV181x/CV180x BSP + MPI SDK 开发文档汇总 BSP + MPI Software Development Document](https://developer.sophgo.com/thread/471.html)
 * [Doc | ISC-V Milk-V Duo User Guide](https://spotpear.com/index/study/detail/id/1038.html)
 * [Doc | Use Opensbi to boot your own operating system](https://community.milkv.io/t/opensbi/681)
 * [Doc | Milk-v Duo Compilation Process Part II- Compiling Small Core FreeRTOS](https://forum.sophgo.com/t/milk-v-duo-compilation-process-part-ii-compiling-small-core-freertos/393)
@@ -33,6 +33,7 @@
 * [Doc | XMODEM-CRC - a simple file transfer protocol](https://en.wikipedia.org/wiki/XMODEM)
 * [Github | Milk-V Duo](https://github.com/orgs/milkv-duo/repositories?type=all)
 * [Github | Sophgo Technologies](https://github.com/sophgo)
+* [Github | Sophgo Boot Tool](https://github.com/platform-system-interface/sg_boot)
 
 ## ESP32
 * [Reference | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf)
