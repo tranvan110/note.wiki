@@ -35,6 +35,12 @@
 * [Github | Sophgo Technologies](https://github.com/sophgo)
 * [Github | Sophgo Boot Tool](https://github.com/platform-system-interface/sg_boot)
 
+## BL616
+* [Datasheet | BL616](https://github.com/bouffalolab/bl_docs/blob/main/BL616_DS/en/BL616_BL618_DS_1.5_en.pdf)
+* [Reference | BL616](https://github.com/bouffalolab/bl_docs/blob/main/BL616_RM/en/BL616_BL618_RM_en_0.95.pdf)
+* [Github | Bouffalo doc](https://github.com/bouffalolab/bl_docs)
+* [Github | Bouffalo SDK](https://github.com/bouffalolab/bouffalo_sdk)
+
 ## ESP32
 * [Reference | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_technical_reference_manual_en.pdf)
 * [Datasheet | ESP32C3](https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf)
