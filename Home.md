@@ -20,6 +20,7 @@
 * [Datasheet | STM32F103](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
 * [Doc | Making my own Programmer/Debugger using ARM SWD](https://qcentlabs.com/posts/swd_banger/)
 * [Doc | Writing Linker Script for STM32](https://medium.com/@csrohit/writing-linker-script-for-stm32-arm-cortex-m3-%EF%B8%8F-fdc2acaaddcc)
+* [Doc | A bare metal programming guide](https://github.com/cpq/bare-metal-programming-guide)
 * [Github | Writing Startup script for Cortex M controllers in C++](https://github.com/csrohit/stm32-startup-cpp/tree/main)
 
 ## CV1800B (Milkv-duo)
