@@ -1,3 +1,6 @@
+## Research
+* [ACS Publications](https://pubs.acs.org/)
+
 ## IC
 * [AQY214 | PhotoMOS relays](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
 * [AL422B | 3Mbits FIFO Field Memory](https://images.100y.com.tw/pdf_file/33-Averlogic-AL422B.pdf)
