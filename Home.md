@@ -87,5 +87,7 @@
 * [Opengl book](https://openglbook.com/chapter-1-getting-started.html)
 * [Learn opengl](https://learnopengl.com/)
 * [The Book of Shaders](https://thebookofshaders.com/)
+* [Matrix multiplication in WebGL2-compute](https://www.ibiblio.org/e-notes/webgl/gpu/mul/sgemm.htm)
 * [Outperform cublas with opengl](https://dmaivel.com/outperform-cublas-with-opengl/)
 * [Github | A software library containing BLAS functions written in OpenGL fragment shaders](https://github.com/dmaivel/glBLAS)
+* [Github | Matrix Multiplication](https://github.com/Fierykev/MatrixMultiplication)
