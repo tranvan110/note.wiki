@@ -1,6 +1,7 @@
 ## Research
 * [ACS Publications](https://pubs.acs.org/)
 * [Indicators](https://www.sahmcapital.com/news/content/8-million-in-2-years-with-just-4-indicators-how-this-24-year-old-beat-90-of-traders-2025-07-11)
+* [King County Parcel Viewer](https://gismaps.kingcounty.gov/parcelviewer2/)
 ## IC
 * [AQY214 | PhotoMOS relays](https://datasheet.octopart.com/AQY214S-Panasonic-datasheet-40123.pdf)
 * [AL422B | 3Mbits FIFO Field Memory](https://images.100y.com.tw/pdf_file/33-Averlogic-AL422B.pdf)
