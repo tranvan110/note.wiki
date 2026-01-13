@@ -93,3 +93,11 @@
 * [Outperform cublas with opengl](https://dmaivel.com/outperform-cublas-with-opengl/)
 * [Github | A software library containing BLAS functions written in OpenGL fragment shaders](https://github.com/dmaivel/glBLAS)
 * [Github | Matrix Multiplication](https://github.com/Fierykev/MatrixMultiplication)
+
+## Machine learning
+* [Wiki | Convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+* [Wiki | U-Net](https://en.wikipedia.org/wiki/U-Net)
+* [Wiki | Autoencoder network](https://en.wikipedia.org/wiki/Autoencoder)
+* [Wiki | Generative adversarial network - GaN](https://en.wikipedia.org/wiki/Generative_adversarial_network)
+* [Wiki | Siamese neural network](https://en.wikipedia.org/wiki/Siamese_neural_network)
+* [Wiki | Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
