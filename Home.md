@@ -100,5 +100,6 @@
 * [Wiki | U-Net](https://en.wikipedia.org/wiki/U-Net)
 * [Wiki | Autoencoder network](https://en.wikipedia.org/wiki/Autoencoder)
 * [Wiki | Generative adversarial network - GaN](https://en.wikipedia.org/wiki/Generative_adversarial_network)
+* [Wiki | Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model)
 * [Wiki | Siamese neural network](https://en.wikipedia.org/wiki/Siamese_neural_network)
 * [Wiki | Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
