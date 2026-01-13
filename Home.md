@@ -103,3 +103,4 @@
 * [Wiki | Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model)
 * [Wiki | Siamese neural network](https://en.wikipedia.org/wiki/Siamese_neural_network)
 * [Wiki | Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
+* [Video | Transformer Neural Networks, ChatGPT's foundation, Clearly Explained](https://www.youtube.com/watch?v=zxQyTK8quyY)
