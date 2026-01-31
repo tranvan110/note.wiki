@@ -104,6 +104,7 @@
 * [Wiki | Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model)
 * [Wiki | Siamese neural network](https://en.wikipedia.org/wiki/Siamese_neural_network)
 * [Wiki | Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
+* [Convolutional Neural Networks from scratch] (https://medium.com/@senanahmedli89)
 * [Generative Adversarial Networks: Build Your First Models](https://realpython.com/generative-adversarial-networks/)
 * [Diffusion models from scratch, from a new theoretical perspective](https://www.chenyang.co/diffusion.html)
 * [Video | U-Net clearly explained, Image Segmentation with AI](https://www.youtube.com/watch?v=oxcgx75k6yU)
