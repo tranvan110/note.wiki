@@ -106,6 +106,7 @@
 * [Wiki | Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning))
 * [Convolutional Neural Networks from scratch](https://medium.com/@senanahmedli89)
 * [Generative Adversarial Networks: Build Your First Models](https://realpython.com/generative-adversarial-networks/)
+* [Detecting and Fixing ‘Dead Neurons’ in Foundation Models](https://neptune.ai/blog/detecting-and-fixing-dead-neurons-in-foundation-models)
 * [Diffusion models from scratch, from a new theoretical perspective](https://www.chenyang.co/diffusion.html)
 * [Video | U-Net clearly explained, Image Segmentation with AI](https://www.youtube.com/watch?v=oxcgx75k6yU)
 * [Video | Transformer Neural Networks, ChatGPT's foundation, Clearly Explained](https://www.youtube.com/watch?v=zxQyTK8quyY)
