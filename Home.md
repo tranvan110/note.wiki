@@ -99,6 +99,7 @@
 * [Wiki | Graph neural network](https://en.wikipedia.org/wiki/Graph_neural_network)
 * [Wiki | Convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network)
 * [Wiki | U-Net](https://en.wikipedia.org/wiki/U-Net)
+* [Wiki | Residual neural network](https://en.wikipedia.org/wiki/Residual_neural_network)
 * [Wiki | Autoencoder network](https://en.wikipedia.org/wiki/Autoencoder)
 * [Wiki | Generative adversarial network - GaN](https://en.wikipedia.org/wiki/Generative_adversarial_network)
 * [Wiki | Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model)
