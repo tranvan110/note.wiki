@@ -109,5 +109,6 @@
 * [Generative Adversarial Networks: Build Your First Models](https://realpython.com/generative-adversarial-networks/)
 * [Diffusion models from scratch, from a new theoretical perspective](https://www.chenyang.co/diffusion.html)
 * [Detecting and Fixing ‘Dead Neurons’ in Foundation Models](https://neptune.ai/blog/detecting-and-fixing-dead-neurons-in-foundation-models)
+* [A Visual Guide to Mamba and State Space Models](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state)
 * [Video | U-Net clearly explained, Image Segmentation with AI](https://www.youtube.com/watch?v=oxcgx75k6yU)
 * [Video | Transformer Neural Networks, ChatGPT's foundation, Clearly Explained](https://www.youtube.com/watch?v=zxQyTK8quyY)
